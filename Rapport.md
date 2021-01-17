@@ -44,6 +44,9 @@ Cette grille de bouton offre des performances acceptables. Le jeu tourne bien et
 
 ## Conclusion
 
+Malgré le contexte actuel, nous sommes parvenus à atteindre tous nos objectifs principaux.
+Le projet pourrait sans doutes être amélioré en utilisant une méthode plus performante pour l'affiche de la grille mais après avoir essayé avec un canvas il semblerait que nous faisions fasse à une limitation de WPF.
+
 ## Sources
 https://fr.wikipedia.org/wiki/Automate_cellulaire
 
