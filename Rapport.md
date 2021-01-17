@@ -38,9 +38,7 @@ Cette grille de bouton offre des performances acceptables. Le jeu tourne bien et
 
 ## Fonctionnalités
 
-
-
-## Guide d'utilisation
+TODO
 
 ## Conclusion
 
